@@ -1,0 +1,31 @@
+# Docker volumes (podatki, baze, logi)
+nextcloud/data/
+nextcloud/db/
+nextcloud/config/
+wordpress/wp-content/
+wordpress/db/
+zammad/storage/
+zammad/db/
+nginx/certs/
+nginx/logs/
+
+# Backupi
+backups/
+
+# Environment datoteke z gesli
+.env
+*.env
+
+# Log datoteke
+*.log
+
+# OS datoteke
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
